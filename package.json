@@ -1,0 +1,14 @@
+{
+    "name": "electron-logging-system",
+    "version": "1.0.0",
+    "description": "electron logging system",
+    "authors": "Thierry",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron ."
+    },
+    "dependencies": {
+        "electron": "^37.2.6",
+        "puppeteer-core": "^24.16.1"
+    }
+}
